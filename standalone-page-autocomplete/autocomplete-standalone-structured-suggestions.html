@@ -28,12 +28,12 @@
   }
 
   .utility-bar {
-    min-height: 42px;
+    min-height: 34px;
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 28px;
-    padding: 0 max(5vw, 24px);
+    gap: 22px;
+    padding: 0 max(4vw, 19px);
     background: #061d36;
     color: #eaf3fb;
     font-size: 13px;
@@ -50,14 +50,14 @@
   }
 
   .brand-row {
-    min-height: 80px;
+    min-height: 64px;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 16px 28px;
+    padding: 13px 22px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 16px;
   }
 
   .brand {
@@ -82,14 +82,14 @@
   }
 
   main {
-    width: min(100% - 40px, 1120px);
-    margin: 48px auto 80px;
+    width: min(100% - 32px, 1120px);
+    margin: 27px auto 64px;
   }
 
   .search-panel {
     position: relative;
     overflow: visible;
-    padding: clamp(28px, 6vw, 58px);
+    padding: clamp(16px, 3.4vw, 32px);
     border-radius: 4px;
     background: linear-gradient(118deg, #07376b 0%, #0755a4 72%, #0879b8 100%);
     color: white;
@@ -97,7 +97,7 @@
   }
 
   .eyebrow {
-    margin: 0 0 10px;
+    margin: 0 0 6px;
     color: #b9e8ff;
     font-size: 12px;
     font-weight: 700;
@@ -114,7 +114,7 @@
 
   .intro {
     max-width: 620px;
-    margin: 14px 0 28px;
+    margin: 8px 0 16px;
     color: #e2edf8;
     font-size: 17px;
   }
@@ -122,14 +122,14 @@
   .domain-controls {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
+    gap: 10px;
     max-width: 800px;
-    margin-bottom: 20px;
+    margin-bottom: 11px;
   }
 
   .domain-field {
     display: grid;
-    gap: 6px;
+    gap: 3px;
   }
 
   .domain-field label {
@@ -140,10 +140,10 @@
 
   .domain-field select {
     width: 100%;
-    min-height: 48px;
+    min-height: 32px;
     border: 1px solid #d5e0e9;
     border-radius: 3px;
-    padding: 0 14px;
+    padding: 0 10px;
     background: white;
     color: var(--ink);
     font: inherit;
@@ -157,7 +157,7 @@
   form {
     display: flex;
     max-width: 800px;
-    gap: 10px;
+    gap: 6px;
   }
 
   .autocomplete {
@@ -168,10 +168,10 @@
   }
 
   input {
-    min-height: 58px;
+    min-height: 38px;
     border: 1px solid transparent;
     border-radius: 3px;
-    padding: 0 18px;
+    padding: 0 11px;
     font: inherit;
   }
 
@@ -190,7 +190,7 @@
   }
 
   input[type=submit] {
-    min-width: 128px;
+    min-width: 102px;
     background: var(--bright-blue);
     color: white;
     font-weight: 700;
@@ -204,14 +204,14 @@
   }
 
   .search-hint {
-    margin: 12px 0 0;
+    margin: 6px 0 0;
     color: #d1e4f4;
     font-size: 13px;
   }
 
   .content-card {
-    margin-top: 26px;
-    padding: 30px clamp(22px, 5vw, 48px);
+    margin-top: 21px;
+    padding: 24px clamp(18px, 4vw, 38px);
     border: 1px solid #e1e7ed;
     border-radius: 4px;
     background: var(--surface);
@@ -233,12 +233,12 @@
   .category-list {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 22px;
+    gap: 8px;
+    margin-top: 18px;
   }
 
   .category-list span {
-    padding: 8px 13px;
+    padding: 6px 10px;
     border: 1px solid #d7e4f0;
     border-radius: 2px;
     background: #f6f9fc;
@@ -250,7 +250,7 @@
   .autocomplete-items {
     position: absolute;
     z-index: 99;
-    top: calc(100% + 5px);
+    top: calc(100% + 4px);
     right: 0;
     left: 0;
     overflow: hidden;
@@ -262,7 +262,7 @@
   }
 
   .autocomplete-items div {
-    padding: 12px 16px;
+    padding: 10px 13px;
     border-bottom: 1px solid #e8edf2;
     background: white;
     cursor: pointer;
@@ -271,21 +271,30 @@
   .autocomplete-items div:last-child { border-bottom: 0; }
   .autocomplete-items div:hover { background: #edf6fc; }
 
+  .autocomplete-items em {
+    color: #8e8d8d;
+  }
+
+  .autocomplete-items .suggestion-domain,
+  .autocomplete-items .suggestion-type {
+    color: #8e8d8d;
+  }
+
   .autocomplete-active {
     background: #e2f3fc !important;
     color: #07376b;
   }
 
   @media (max-width: 600px) {
-    .utility-bar { justify-content: center; gap: 16px; padding: 10px 16px; }
-    .brand-row { min-height: 68px; padding: 14px 20px; }
+    .utility-bar { justify-content: center; gap: 13px; padding: 8px 13px; }
+    .brand-row { min-height: 54px; padding: 11px 16px; }
     .header-note { font-size: 12px; text-align: right; }
-    main { width: min(100% - 24px, 1120px); margin-top: 24px; }
-    .search-panel { padding: 28px 20px; }
-    .domain-controls { grid-template-columns: 1fr; gap: 12px; }
+    main { width: min(100% - 19px, 1120px); margin-top: 14px; }
+    .search-panel { padding: 16px 13px; }
+    .domain-controls { grid-template-columns: 1fr; gap: 7px; }
     form { flex-direction: column; }
     input[type=submit] { width: 100%; }
-    .content-card { margin-top: 16px; }
+    .content-card { margin-top: 13px; }
   }
 </style>
 </head>     
@@ -377,12 +386,21 @@ function autocomplete(inp, getData) {
           var fromText = document.createElement("em");
           fromText.textContent = "from";
           b.appendChild(fromText);
-          b.appendChild(document.createTextNode(" " + suggestion.domainLabel + " "));
+          b.appendChild(document.createTextNode(" "));
+          var domainLabel = document.createElement("span");
+          domainLabel.className = "suggestion-domain";
+          domainLabel.textContent = suggestion.domainLabel;
+          b.appendChild(domainLabel);
+          b.appendChild(document.createTextNode(" "));
 
           var inText = document.createElement("em");
           inText.textContent = "in";
           b.appendChild(inText);
-          b.appendChild(document.createTextNode(" " + suggestion.typeLabel));
+          b.appendChild(document.createTextNode(" "));
+          var typeLabel = document.createElement("span");
+          typeLabel.className = "suggestion-type";
+          typeLabel.textContent = suggestion.typeLabel;
+          b.appendChild(typeLabel);
 
           b.addEventListener("click", function(selectedSuggestion) {
             return function() {
